@@ -1,0 +1,22 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+
+# Local machine & IDE
+local.properties
+.idea/
+*.iml
+*.hprof
+.cxx/
+
+# Keystores & signing secrets
+*.jks
+*.keystore
+keystore.properties
+
+# OS files
+.DS_Store
+Thumbs.db

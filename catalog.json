@@ -1,0 +1,23 @@
+{
+  "apps": [
+    {
+      "id": "d0r4nn/MergenStore",
+      "name": "MergenStore",
+      "description": "Mergen Android uygulamaları için Orion Material 3 Expressive tasarımlı resmi uygulama mağazası.",
+      "category": "Araçlar",
+      "packageName": "com.mergen.store",
+      "accentColor": "#4C4ECD",
+      "featured": true,
+      "platform": "ANDROID"
+    },
+    {
+      "id": "d0r4nn/mergenv1-patches",
+      "name": "MergenV1 Patches",
+      "description": "TikTok & TikTok You için 120Hz yay fiziği ve modern arayüz yamaları.",
+      "category": "Yama & Modül",
+      "accentColor": "#006684",
+      "featured": false,
+      "platform": "MODULE"
+    }
+  ]
+}
